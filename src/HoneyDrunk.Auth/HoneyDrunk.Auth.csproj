@@ -40,7 +40,8 @@
     <PackageReference Include="HoneyDrunk.Vault" Version="0.8.2" />
     <PackageReference Include="HoneyDrunk.Vault.Providers.AppConfiguration" Version="0.8.2" />
     <PackageReference Include="HoneyDrunk.Vault.Providers.AzureKeyVault" Version="0.8.2" />
-    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.25.0" />
   </ItemGroup>
 
@@ -49,7 +50,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Update="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.100" />
+    <PackageReference Update="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.101" />
   </ItemGroup>
 
   <ItemGroup>
